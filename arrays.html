@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1> Array Examples</h1>
+    <script>
+
+        let cars = ["BMW","Audi","Tata","Mahindra","Toyota","Honda","Suzuki"];
+        
+        for(let i=0; i<cars.length; i++){
+            document.write(cars[i] + "<br>");
+        }
+
+    </script>
+
+    <script>
+        var array = [10,20,30,40,50,60,70];
+        var sum = 0;
+
+        for(let i = 0; i<array.length; i++){
+            document.write(array[i]);
+            sum += array[i];
+        }
+            document.write("total sum"+sum);
+      
+    </script>
+
+
+<script>
+
+     var array3 = [10,20,30,40,50,60,70];
+     var sum = 0;
+
+     for( let i=0; i<3; i++){
+        document.write(array[i]);
+        sum+= array[i];
+     }
+     document.write("total sum"+sum);
+
+</script>
+
+
+<script>
+
+   var array3 = [10,20,30,40,50,60,70];
+     var sum = 0;
+
+     for( let i=array.length-3; i<array.length; i++){
+        document.write(array[i]);
+        sum+= array[i];
+     }
+     document.write("total sum"+sum);
+
+</script>
+    
+</body>
+</html>

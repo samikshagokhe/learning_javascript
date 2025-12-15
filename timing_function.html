@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Digital Clock</h1>
+    <h2 class="clock_d" id="clock"></h2>
+    <p id="msg">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iste veritatis, provident porro perferendis iure minus minima quod dolores rerum mollitia sint, deserunt quaerat consequatur reiciendis debitis dolorum. Quidem, dicta quasi.</p>
+
+    <h1>Counter</h1>
+    <h2 id="count">0</h2>
+    <button onclick="stopCounter()">Stop</button>
+    <script>
+        let count =0;
+        let counter = setInterval(function(){
+            count++;
+            document.getElementById("count").innerHTML = count;
+        },1000);
+        function stopCounter(){
+            clearInterval(counter);
+        }
+    </script>
+    
+    <script>
+        function showTime(){
+            let now = new Date();
+
+            let time = now.toLocaleTimeString();
+
+            document.getElementById("clock").innerHTML = time;
+            setInterval(showTime,1000);
+        }
+        showTime();
+    </script>
+
+    <script>
+        setTimeout(function(){
+            document.getElementById("msg").innerHTML+ "hello samiksha";
+        },4000)
+    </script>
+    
+</body>
+</html>

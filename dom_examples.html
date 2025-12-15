@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- example 1 -->
+    <h1> Change Heading using DOM </h1>
+    <h2 id="title"> Old Heading </h2>
+    <button onclick="OnChangeHeading()"> Change Heading </button>
+    <hr>
+
+    <!-- example 2 -->
+    <h1> Change Style color using DOM</h1>
+    <h2 id="msg"> Its samiksha</h2>
+    <button onclick="OnChangeColor()"> Change Color </button>
+    <hr>
+
+    <!-- example 3 -->
+    <h1> Change Image </h1>
+    <img src="Images/kashmir.jpg" id="myImg" alt="" height="200px" width="200px">
+    <button onclick="changeImg()"> Change Image</button>
+    <hr>
+
+    <!-- example 4 -->
+    <h1>Display Input From User</h1>
+    <input type="text" placeholder="Enter Something" id="msgInput">
+    <button onclick="showMsg()"> Show Massage</button>
+    <h3 style="color: blue;" id="output"></h3>
+    <hr>
+
+    <!-- example 5 -->
+    <h1> delete msg</h1>
+    <p id="removePara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi mollitia repellat, quaerat minima
+        id fuga vero aliquid sunt hic soluta aliquam perspiciatis quod dolorum in nam voluptatem quos ullam labore?</p>
+    <button onclick="removeMsg()">Remove</button>
+    <hr>
+
+    <!-- example 6 -->
+    <p id="para1">Change Font size</p>
+    <button onclick="increase()">+</button>
+    <button onclick="decrease()">-</button>
+    <hr>
+    <script>
+        let size = 16;
+
+        function increase(){
+            size++;
+            document.getElementById("para1").style.fontSize = size + "px";
+        }
+
+        function decrease(){
+            size--;
+            document.getElementById("para1").style.fontSize = size + "px";
+        }
+    </script>
+
+    <!-- example 7 -->
+    <button onclick="toggleTheme()"> Toggle Theme</button>
+    <h2>Welcome Home</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam cum provident voluptate optio aperiam natus officiis libero, id reiciendis qui perspiciatis in sapiente rerum nesciunt aspernatur? Cupiditate quaerat voluptates quam?</p>
+    <style>
+        body{
+            background-color: white;
+            color: black;
+            transition: 0.5s;
+        }
+        .dark-mode{
+            background-color: black;
+            color: white;
+        }
+    </style>
+
+    <script>
+        function toggleTheme(){
+            document.body.classList.toggle("dark-mode")
+        }
+    </script>
+
+
+    <script>
+        function OnChangeHeading() {
+            document.getElementById("title").innerHTML = "New Heading";
+        }
+
+        function OnChangeColor() {
+            document.getElementById("msg").style.color = "red";
+        }
+
+        function changeImg() {
+            document.getElementById("myImg").src = "Images/lakshdweep.jpg";
+        }
+
+        function showMsg() {
+            let msg = document.getElementById("msgInput").value;
+
+            document.getElementById("output").innerHTML = "Hello Its me" + msg;
+        }
+
+        function removeMsg() {
+            document.getElementById("removePara").remove();
+        }
+
+    </script>
+
+</body>
+
+</html>

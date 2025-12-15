@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        var name = "Samiksha"; //global scope
+        var name = "Shital"; //can re assign
+        name = "Sejal";  // can re declare
+        document.write(name);
+
+        let name1 = "Gokhe"; //functional or block scope
+        // let name1 ="Khavse"; //can not re assign
+        name1 = "Sakhare"; //can re declare
+        document.write(name1);
+
+        const name2 = "Prabal"; //functional or block scope
+        // const name2 ="Atharva"; //can not re assign
+        // name2 ="Prathmesh"; //can not re declare
+        document.write(name2);
+
+    </script>
+
+    <script>
+        function example() {
+            var x = 1; //function scope
+            let y = 2; //block scope
+            const z = 3; //block scope
+
+            if (true) {
+                var x = 10; //re assign
+                let y = 20;
+                const z = 30;
+                document.write("x:" + x + "<br>");
+                document.write("y:" + y + "<br>");
+                document.write("z:" + z + "<br>"); // 10,20,30
+            }
+                document.write("x:" + x + "<br>");
+                document.write("y:" + y + "<br>");
+                document.write("z:" + z + "<br>"); // 10,2,3
+
+        }
+        example();
+    </script>
+
+</body>
+
+</html>

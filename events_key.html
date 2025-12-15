@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- onkeypress="hello()", onresize="hello()", onscroll"hello()"" -->
+<body oncontextmenu="return false" onselectstart="return false">
+
+    <button onclick="hello()"> Single Click </button>
+    <button ondblclick="hello()"> Double Click </button>
+    <button oncontextmenu="hello()"> Double right click </button>
+    <button onmouseenter="hello()"> On Mouse Enter </button>
+    <button onmouseout="hello()"> On Mouse Out </button>
+
+    <script>
+        function hello(){
+            alert("Welcome to Key Events");
+        }
+    </script>
+    
+</body>
+</html>
